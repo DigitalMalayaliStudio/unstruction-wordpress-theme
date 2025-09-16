@@ -1,72 +1,60 @@
-```txt
-== Unstruction ==
+<div align="center">
 
-Contributors: Digital Malayali Studio
-Requires at least: 6.8
-Tested up to: 6.8
-Requires PHP: 7.4
-License: GPLv3
-License URI: https://www.gnu.org/licenses/gpl-3.0.html
+# Unstruction
 
-== Description ==
+[![WordPress Theme Version](https://img.shields.io/wordpress/theme/v/unstruction?logo=wordpress&labelColor=%2321759B)](https://wordpress.org/themes/unstruction/)
+[![WordPress Theme Downloads](https://img.shields.io/wordpress/theme/dt/unstruction?logo=wordpress&labelColor=%2321759B&color=green)](https://wordpress.org/themes/unstruction/)
+[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/DigitalMalayaliStudio/unstruction-wordpress-theme/total?logo=github&labelColor=%23181717&color=%232f81f7)](https://github.com/DigitalMalayaliStudio/unstruction-wordpress-theme/releases)
 
-Free block theme for setting up a simple and easy “Website Under Construction”, “Coming Soon” or “Under Maintenance” page. It’s powered by Shoelace web components, which provide modern, accessible, and reusable UI elements. The theme includes a built-in countdown timer, making it simple to display the time remaining until your website launch or reopening. It is lightweight, responsive, automatically chooses dark or light mode based on user preference and is designed for full site editing, giving you complete control without the need for custom code or additional plugins. Perfect for anyone preparing a new website launch, redesigning an existing site, or enabling maintenance mode, this theme offers a clean and professional placeholder page that can be published in minutes. With its minimal design, countdown feature, and easy customization, it helps you communicate with visitors and keep your brand visible until your website is ready to go live.
+[![Static Badge](https://img.shields.io/badge/html-template-blue?logo=html5&logoColor=white&labelColor=E34F26)](https://github.com/DigitalMalayaliStudio/unstruction)
+[![Static Badge](https://img.shields.io/badge/jekyll-theme-white?logo=jekyll&logoColor=white&labelColor=CC0000&color=grey)](https://github.com/DigitalMalayaliStudio/unstruction-jekyll-theme/)
 
-== Changelog ==
+A minimal, easy-to-setup free WordPress block theme to create a 'website under construction' or 'website under maintenance' page.
 
-= 1.0 =
-* Initial release
+![Screenshot](screenshot.png)
 
-= 1.1 =
-* Removed example links
-* Included non-minified CSS
+[**Live Demo**](https://unstruction.digitalmalayali.in/) | [**Try Online**](https://playground.wordpress.net/?theme=unstruction)
 
-= 1.2 =
-* Removed few more example links
-* Updated block variation preview
+</div>
 
-= 1.3 =
-* Added prefixes in script.js
+## Contents
+- [Unstruction](#unstruction)
+  - [Contents](#contents)
+  - [Features](#features)
+  - [Installation](#installation)
+  - [FAQ](#faq)
+    - [How to set the date for the countdown timer?](#how-to-set-the-date-for-the-countdown-timer)
+    - [How to change the contact details?](#how-to-change-the-contact-details)
+    - [How to change the theme colour?](#how-to-change-the-theme-colour)
+  - [Contributing](#contributing)
+  - [License](#license)
 
-= 1.4 =
-* Sanitize URL in footer pattern
-* Theme tested on WordPress 6.4 onwards
+## Features
+- 😊 Based on the [Unstruction](https://github.com/DigitalMalayaliStudio/unstruction) template.
+- 👞 Powered by [Shoelace](https://shoelace.style/), an amazing web components library.
+- ⏱️ Displays a countdown timer until the website launch date.
+- 🌙 Automatically chooses dark/light mode based on user's system preference.
+- ☎️ Option to show the necessary contact info.
 
-== FAQ ==
+## Installation
+You can either install Unstruction through [WordPress theme directory](https://wordpress.org/themes/unstruction/) or by downloading the latest version manually from the [Releases](https://github.com/DigitalMalayaliStudio/unstruction-wordpress-theme/releases).
 
-=== How to set the date for the countdown timer? ===
+## FAQ
+### How to set the date for the countdown timer?
 
-Go to Tools > Theme File Editor. In the Theme Files side panel, navigate to assets > js > script.js. On line 14, you can set the target date.
+Go to **Tools** > **Theme File Editor**. In the Theme Files side panel, navigate to **assets** > **js** > **script.js**. On [line 14](https://github.com/DigitalMalayaliStudio/unstruction-wordpress-theme/blob/3799962532aad490d7c5eafacc1a2ad1e470533f/assets/js/script.js#L14), you can set the target date.
 
-=== How to change the contact details? ===
+### How to change the contact details?
 
 Open the Block Editor and expand the group block 'card' to find the 'contact' group. Edit the Custom HTML block to update your contact details.
 
-=== How to change the theme colour? ===
+### How to change the theme colour?
 
-You can use Shoelace colour tokens to set a consistent theme across the website. By default, the colour token used is 'orange'. Go to Tools > Theme File Editor > theme.json. On line 30, change 'orange' to the colour token you prefer. Refer to this guide for a list of available colour tokens: https://shoelace.style/tokens/color
+You can use Shoelace colour tokens to set a consistent theme across the website. By default, the colour token used is 'orange'. Go to **Tools** > **Theme File Editor** > **theme.json**. On [line 30](https://github.com/DigitalMalayaliStudio/unstruction-wordpress-theme/blob/3799962532aad490d7c5eafacc1a2ad1e470533f/theme.json#L30), change 'orange' to the colour token you prefer. Refer to [this](https://shoelace.style/tokens/color) guide for a list of available colour tokens.
 
-== Resources ==
 
-* Sholeace web components © 2020 A Beautiful Site LLC, MIT, https://shoelace.style/
-* Settings icon (modified and used as icon for construction block variation and preview image) from Material Design Icons, © Pictogrammers, Apache 2.0, https://pictogrammers.com/library/mdi/
-* Maintenance icon (used for maintenance block variation) from Siemens Industrial Experience Icons © 2019–2025 Siemens AG, MIT, https://github.com/siemens/ix-icons
+## Contributing
+[Bug reports](https://github.com/DigitalMalayaliStudio/unstruction-wordpress-theme) and [pull requests](https://github.com/DigitalMalayaliStudio/unstruction-wordpress-theme/pulls) are welcome. If you like this theme, please give it a star! And if you've used this theme on your website, feel free to add it below.
 
-== Copyright ==
-
-Unstruction WordPress Theme, (C) 2025 Digital Malayali Studio
-Unstruction is distributed under the terms of the GNU GPL.
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <https://www.gnu.org/licenses/>.
-```
+## License
+The theme is available as open source under the terms of the [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0.html).
