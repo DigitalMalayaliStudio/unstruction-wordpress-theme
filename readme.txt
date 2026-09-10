@@ -2,14 +2,14 @@
 
 Contributors: Digital Malayali Studio
 Requires at least: 6.8
-Tested up to: 6.8
+Tested up to: 7.1
 Requires PHP: 7.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 == Description ==
 
-Free block theme for setting up a simple and easy “Website Under Construction”, “Coming Soon” or “Under Maintenance” page. It’s powered by Shoelace web components, which provide modern, accessible, and reusable UI elements. The theme includes a built-in countdown timer, making it simple to display the time remaining until your website launch or reopening. It is lightweight, responsive, automatically chooses dark or light mode based on user preference and is designed for full site editing, giving you complete control without the need for custom code or additional plugins. Perfect for anyone preparing a new website launch, redesigning an existing site, or enabling maintenance mode, this theme offers a clean and professional placeholder page that can be published in minutes. With its minimal design, countdown feature, and easy customization, it helps you communicate with visitors and keep your brand visible until your website is ready to go live.
+A free block theme for quickly setting up a "Coming Soon," "Under Construction," or "Under Maintenance" page. Built with Shoelace web components, it includes a countdown timer to show visitors when your site will launch or reopen, and it's lightweight, responsive, and automatically adapts to light or dark mode. Designed for full site editing, it needs no custom code or extra plugins, making it perfect for a new launch, a redesign, or scheduled maintenance, with a clean, professional placeholder page you can publish in minutes to keep your brand visible until you're ready to go live.
 
 == Changelog ==
 
@@ -30,6 +30,11 @@ Free block theme for setting up a simple and easy “Website Under Construction�
 = 1.4 =
 * Sanitize URL in footer pattern
 * Theme tested on WordPress 6.4 onwards
+
+= 1.5 =
+* Update default image and theme description
+* Minor JS improvements
+* Tested up to WordPress 7.1
 
 == FAQ ==
 
@@ -53,7 +58,7 @@ You can use Shoelace colour tokens to set a consistent theme across the website.
 
 == Copyright ==
 
-Unstruction WordPress Theme, (C) 2025 Digital Malayali Studio
+Unstruction WordPress Theme, (C) 2026 Digital Malayali Studio
 Unstruction is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify

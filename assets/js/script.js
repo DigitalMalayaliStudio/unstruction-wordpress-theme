@@ -11,9 +11,8 @@ document.addEventListener("DOMContentLoaded", function () {
 const unstruction_timerId = setInterval(unstruction_timer, 1000);
 
 function unstruction_timer() {
-    const target = new Date('Jan 1, 3000, 00:00:00').getTime(); // Target date
-    const current = new Date().getTime();
-    const diff = target - current;
+    const target = new Date('Jan 1, 2100, 00:00:00').getTime(); // Target date
+    const diff = target - Date.now();
 
     const s = 1000;
     const m = s * 60;
